@@ -1,6 +1,6 @@
 # Desafio Indicium - Análise de Dados e Machine Learning
 
-### Autor: [Paulo Rocha]
+### Autor: Paulo Rocha
 
 ---
 
@@ -53,4 +53,5 @@ Para replicar a análise e os resultados, siga os passos abaixo:
 * `imdb_model.pkl`: O modelo de Machine Learning treinado.
 * `ohe_encoder.pkl`: O codificador OneHotEncoder treinado para as variáveis categóricas.
 * `requirements.txt`: Lista de pacotes e suas versões.
+
 * `README.md`: Este arquivo.
